@@ -31,7 +31,7 @@ Casambi networks run on either **Classic** or **Evolution** firmware:
 > **Which integration should you use?**
 > - For **Classic** firmware networks: **Use this integration (`casambi-classic-bt-hass`)**.
 > - For **Evolution** firmware networks: Use [lkempf/casambi-bt-hass](https://github.com/lkempf/casambi-bt-hass).
-> - For **Cloud API Gateway** setups: Consider [markhutsefluts/home_assistant_casambi](https://github.com/markhutsefluts/home_assistant_casambi), a maintained fork of the archived [hellqvio86/home_assistant_casambi](https://github.com/hellqvio86/home_assistant_casambi). It requires your own Casambi Cloud API key.
+> - For **Cloud API Gateway** setups (existing/legacy API keys only): Consider [markhutsefluts/home_assistant_casambi](https://github.com/markhutsefluts/home_assistant_casambi), a maintained fork of the archived [hellqvio86/home_assistant_casambi](https://github.com/hellqvio86/home_assistant_casambi). Note that Casambi restricts Cloud API keys and they are generally no longer issued to individual end users.
 
 ---
 
